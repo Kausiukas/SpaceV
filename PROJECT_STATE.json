@@ -1,0 +1,10 @@
+{
+  "architecture_revision": 2,
+  "milestone": "Gate A",
+  "status": "awaiting external build evidence",
+  "requirements_total": 12,
+  "verified": [],
+  "experiment": {"case": "lost-ack", "classification": "SYNTHETIC"},
+  "next_unblocked": "LAB-02",
+  "blocked": ["DEMO-01"]
+}
