@@ -4,7 +4,7 @@
   "status": "awaiting external build evidence",
   "requirements_total": 12,
   "verified": [],
-  "experiment": {"case": "outage-retry", "classification": "SYNTHETIC"},
-  "next_unblocked": "LAB-04",
+  "experiment": {"case": "fifo-congestion", "classification": "SYNTHETIC"},
+  "next_unblocked": "LAB-06",
   "blocked": ["DEMO-01"]
 }
