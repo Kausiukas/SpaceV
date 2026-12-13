@@ -1,6 +1,6 @@
 # Evidence review
 
-The offline model assumes one sender, one receiver and trusted local storage. It reopens SQLite connections, without killing processes or exercising a network. CI success covers the model only.
+The offline model assumes one sender, one receiver and trusted local storage. LAB-01 reopens SQLite connections. LAB-02 exits a child after the stores close with ACK suppressed, then starts a fresh recovery process. Neither exercises a network or crashes during a write. CI success covers the model only.
 
 For Gate A, privately record build, case, verified non-satellite uplink for each peer, local links and relay placement. Check outbound relay TLS and registration, inner mutual TLS, HELLO and manifest agreement, then bidirectional delivery with durable inbox and acknowledged outbox records. Follow the complete revision 2 specification and demo checklist.
 
