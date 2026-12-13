@@ -4,7 +4,7 @@
   "status": "awaiting external build evidence",
   "requirements_total": 12,
   "verified": [],
-  "experiment": {"case": "restart-after-lost-ack", "classification": "SYNTHETIC"},
-  "next_unblocked": "LAB-03",
+  "experiment": {"case": "outage-retry", "classification": "SYNTHETIC"},
+  "next_unblocked": "LAB-04",
   "blocked": ["DEMO-01"]
 }
