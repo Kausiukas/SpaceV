@@ -4,7 +4,13 @@
   "status": "awaiting external build evidence",
   "requirements_total": 12,
   "verified": [],
-  "experiment": {"case": "fifo-congestion", "classification": "SYNTHETIC"},
-  "next_unblocked": "LAB-06",
-  "blocked": ["DEMO-01"]
+  "experiment": {
+    "case": "bounded-window-ack-timer",
+    "classification": "SYNTHETIC"
+  },
+  "next_unblocked": null,
+  "blocked": [
+    "DEMO-01",
+    "VERIFY-01"
+  ]
 }
