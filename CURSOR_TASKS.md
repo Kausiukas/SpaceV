@@ -1,7 +1,7 @@
 # SpaceV — Cursor daily work orders
 
-**Updated:** 2026-12-17 (Europe/Vilnius)  
-**Status:** READY — local implementation; external verification is not started.  
+**Updated:** 2026-12-18 (Europe/Vilnius)  
+**Status:** ACTIVE — local implementation handoff; external verification is not evidenced in shared records.  
 **Architecture:** revision 2. Research baseline: `3aaab6023141bf6f6f79fa00ea9bb56944d9e290`.
 
 This is the single daily task queue maintained by the research coordinator. Read it at the start of each work session from the latest `main`, then work from the active item below. This public file is a sanitized handoff; the owner supplies the private rev 2 specification and first-demo checklist locally. Do not copy private sources into this repository.
@@ -42,5 +42,6 @@ This is the single daily task queue maintained by the research coordinator. Read
 ## Latest research check
 
 - LAB-06 merged on 2026-12-17; offline lab results remain synthetic.
-- Current recorded state: external build evidence pending; Gate A NOT RUN in shared records; Gate B 0/12 verified. Do not infer the absence of a local unshared build.
+- Checked 2026-12-18: main offline CI passed; no Cursor hand-back was visible in the shared records checked. Retain the active local candidate task. This does not establish whether private local work has started.
+- External Gate A remains NOT RUN in shared records; Gate B remains 0/12 verified.
 - Pending LAB-07 adaptive-timer experiment is a research proposal, not part of this implementation.
