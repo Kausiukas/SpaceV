@@ -1,6 +1,6 @@
 # SpaceV — Cursor daily work orders
 
-**Updated:** 2026-12-19 (Europe/Vilnius)  
+**Updated:** 2026-12-20 (Europe/Vilnius)  
 **Status:** ACTIVE — review the existing private implementation; external verification is not evidenced in shared records.  
 **Architecture:** revision 2. Research baseline: `3aaab6023141bf6f6f79fa00ea9bb56944d9e290`.
 
@@ -17,7 +17,7 @@ This is the single daily task queue maintained by the research coordinator. Read
 
 ### Acceptance and hand-back
 
-- Record the actual tested commit, commands, environment and local topology.
+- Record the actual tested commit, commands and environment. For each node separately, report upstream internet provider/access and how it was verified, local Ethernet/Wi-Fi link, and relay placement. Mark unknowns explicitly; a wired local link alone does not establish a non-satellite uplink.
 - Record baseline test count/status and each candidate check as NOT RUN / PASS / FAIL / INCONCLUSIVE.
 - For R5 record case/message ID, durable commit evidence, confirmed ACK suppression point, same-ID retry, final sender confirmation and receiver row count. Keep raw and redacted operational logs in private storage; commit only sanitized, non-sensitive summaries.
 - Return the implementation summary, local commit, reproduction commands, evidence status and highest-value blocker to the owner. Stop for review; no push, merge, or external deployment unless separately authorized.
@@ -41,6 +41,6 @@ This is the single daily task queue maintained by the research coordinator. Read
 ## Latest research check
 
 - LAB-06 merged on 2026-12-17; offline lab results remain synthetic.
-- Checked 2026-12-19: main offline CI passed; no new private implementation hand-back or external test evidence appeared in shared SpaceX/work. Retain the active inventory and local R5 rehearsal task; private progress remains unknown.
+- Checked 2026-12-20: main offline CI passed; no new private implementation hand-back or external test evidence appeared in shared records. Retain the active inventory and local R5 rehearsal task; private progress remains unknown. The external baseline still needs verified non-satellite upstream access for each peer.
 - External Gate A remains NOT RUN in shared records; Gate B remains 0/12 verified.
 - Pending LAB-07 adaptive-timer experiment is a research proposal, not part of this implementation.
