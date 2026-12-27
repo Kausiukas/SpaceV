@@ -1,6 +1,6 @@
 # SpaceV — Cursor daily work orders
 
-**Updated:** 2026-12-26 (Europe/Vilnius)  
+**Updated:** 2026-12-27 (Europe/Vilnius)  
 **Status:** ACTIVE — review the existing private implementation; external verification is not evidenced in shared records.  
 **Architecture:** revision 2. Research baseline: `3aaab6023141bf6f6f79fa00ea9bb56944d9e290`.
 
@@ -32,6 +32,7 @@ This is the single daily task queue maintained by the research coordinator. Read
 | 2 | DEMO-01 external Gate A: ordinary-internet evidence, verified non-satellite uplinks for both peers | Waiting for reviewed candidate and owner-approved test topology |
 | 3 | VERIFY-01: all R1–R12 cases on the same candidate build | Waiting for Gate A evidence |
 | 4 | Starlink Mini comparison, operational hardening and separate consensus research | Later scope; not authorized here |
+| 5 | Terrestrial cellular bearer continuity and owner-controlled eSIM/numbering dependencies | Parallel research only; no Cursor implementation assignment. Lawful network, number and interconnect rights remain open. |
 
 ## Daily coordination rules
 
@@ -43,6 +44,6 @@ This is the single daily task queue maintained by the research coordinator. Read
 ## Latest research check
 
 - LAB-06 merged on 2026-12-17; offline lab results remain synthetic.
-- Checked 2026-12-26: main offline CI passed; no new private implementation hand-back or external test evidence appeared in shared records. Retain the active inventory and local R5 rehearsal task; private progress remains unknown. The external baseline still needs verified non-satellite upstream access for each peer.
+- Checked 2026-12-27: main offline CI passed; no private implementation hand-back or external test evidence appeared in shared records. Retain the active inventory and local R5 rehearsal task; private progress remains unknown. The external baseline still needs verified non-satellite upstream access for each peer. A terrestrial cellular IP uplink needs its own upstream proof; local Wi-Fi/Ethernet or handset state alone is insufficient. Parallel cellular research is proposal-only.
 - External Gate A remains NOT RUN in shared records; Gate B remains 0/12 verified.
 - Pending LAB-07 adaptive-timer experiment is a research proposal, not part of this implementation.
